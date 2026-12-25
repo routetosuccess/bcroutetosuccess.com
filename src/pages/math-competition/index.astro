@@ -227,9 +227,6 @@ const mapUrl = shown?.location
         <section id="results" aria-labelledby="results-heading">
           <h2 id="results-heading">{last.year} Results</h2>
           <CompetitionResults competition={last} />
-          <div class="photos-soon">
-            <ComingSoon text={`Photos from the ${last.year} Math Competition are coming soon.`} />
-          </div>
         </section>
       )
     }
@@ -271,6 +268,14 @@ const mapUrl = shown?.location
         </section>
       )
     }
+
+    <section id="photos">
+      <h2>2026 Math Competition Photos</h2>
+      <p>See photos from the 2026 Math Competition on Google Drive.</p>
+      <a class="button" href="https://drive.google.com/drive/folders/1wrMzr_a-co53G7B-DEOT4jKrk5Q3q0Ze">
+        2026 Math Competition Photos <span aria-hidden="true">→</span>
+      </a>
+    </section>
 
     <section id="rounds-and-divisions">
       <h2>Rounds &amp; Divisions</h2>
@@ -367,10 +372,6 @@ const mapUrl = shown?.location
 <style>
   #results {
     scroll-margin-top: 7rem;
-  }
-
-  .photos-soon {
-    margin-top: 1.5rem;
   }
 
   .competition-hero {
